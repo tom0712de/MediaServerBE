@@ -1,0 +1,4 @@
+{
+	"moviePath": "/home/tom/movies",
+	"movieDataPath": "/home/tom/movies/JsonFiles/Movie_infoJSOn.txt"
+}

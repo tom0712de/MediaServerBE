@@ -1,0 +1,13 @@
+/home/tom/pogrammieren/MediaServerBE/bin/Release/net8.0/publish/MediaServerBE
+/home/tom/pogrammieren/MediaServerBE/bin/Release/net8.0/publish/appsettings.Development.json
+/home/tom/pogrammieren/MediaServerBE/bin/Release/net8.0/publish/appsettings.json
+/home/tom/pogrammieren/MediaServerBE/bin/Release/net8.0/publish/MediaServerBE.dll
+/home/tom/pogrammieren/MediaServerBE/bin/Release/net8.0/publish/MediaServerBE.deps.json
+/home/tom/pogrammieren/MediaServerBE/bin/Release/net8.0/publish/MediaServerBE.runtimeconfig.json
+/home/tom/pogrammieren/MediaServerBE/bin/Release/net8.0/publish/MediaServerBE.pdb
+/home/tom/pogrammieren/MediaServerBE/bin/Release/net8.0/publish/Microsoft.AspNetCore.OpenApi.dll
+/home/tom/pogrammieren/MediaServerBE/bin/Release/net8.0/publish/Microsoft.OpenApi.dll
+/home/tom/pogrammieren/MediaServerBE/bin/Release/net8.0/publish/Newtonsoft.Json.dll
+/home/tom/pogrammieren/MediaServerBE/bin/Release/net8.0/publish/Swashbuckle.AspNetCore.Swagger.dll
+/home/tom/pogrammieren/MediaServerBE/bin/Release/net8.0/publish/Swashbuckle.AspNetCore.SwaggerGen.dll
+/home/tom/pogrammieren/MediaServerBE/bin/Release/net8.0/publish/Swashbuckle.AspNetCore.SwaggerUI.dll

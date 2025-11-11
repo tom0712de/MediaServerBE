@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "YJEgkB0F0TubOfbnigPoL1bnIcP8oW5z7sLvP/l0PG0=",
+  "Source": "MediaServerBE",
+  "BasePath": "_content/MediaServerBE",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
