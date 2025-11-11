@@ -12,7 +12,7 @@ using System.Web;
 
 var builder = WebApplication.CreateBuilder(args);
 
-string fileDir="/home/tom/movies";
+string fileDir="/home/tom/movies"; //Placeholder pobably not needed
 string JsonPath="/home/tom/movies/JsonFiles/Movie_infoJSOn.txt";
 Movie newestMovieJson= new Movie();
 builder.WebHost.ConfigureKestrel(options =>
